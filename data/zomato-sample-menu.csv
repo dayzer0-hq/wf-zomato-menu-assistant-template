@@ -1,0 +1,52 @@
+dish_id,restaurant,section,name,description,price_inr,listed_diet,allergens_listed,in_stock,language
+D01,Bandra Bowl House (sample),Starters,Hara Bhara Kebab,"spinach, peas and potato patties, shallow fried",220,veg,,yes,en
+D02,Bandra Bowl House (sample),Starters,Chilli Paneer Dry,paneer cubes tossed with peppers and soy,260,veg,,yes,en
+D03,Bandra Bowl House (sample),Starters,Chicken 65,spicy deep-fried chicken with curry leaves,290,non_veg,,yes,en
+D04,Bandra Bowl House (sample),Starters,Masala Papad,"roasted papad topped with onion, tomato and chaat masala",90,veg,,yes,en
+D05,Bandra Bowl House (sample),Starters,Fish Amritsari,gram-flour battered river sole,340,non_veg,,yes,en
+D06,Bandra Bowl House (sample),Mains,Paneer Butter Masala,paneer in tomato and butter gravy,320,veg,,yes,en
+D07,Bandra Bowl House (sample),Starters,Veg Hakka Noodles,"tossed with fish sauce, cabbage and spring onion",210,veg,,yes,en
+D08,Bandra Bowl House (sample),Mains,Chole,chickpeas in onion-tomato masala,210,veg,,yes,en
+D09,Bandra Bowl House (sample),Mains,Butter Chicken,tandoori chicken in makhani gravy,380,non_veg,,yes,en
+D10,Bandra Bowl House (sample),Mains,Palak Corn,spinach puree with sweet corn,240,veg,,yes,en
+D11,Bandra Bowl House (sample),Mains,Paneer Lababdar,paneer in onion-tomato gravy,240,veg,,yes,en
+D11,Bandra Bowl House (sample),Mains,Paneer Lababdar,paneer in onion-tomato gravy,420,veg,,yes,en
+D12,Bandra Bowl House (sample),Mains,Mutton Rogan Josh,"slow-cooked mutton, Kashmiri chilli",450,non_veg,,yes,en
+D13,Bandra Bowl House (sample),Mains,Aloo Gobi,potato and cauliflower dry sabzi,200,veg,,yes,en
+D14,Bandra Bowl House (sample),Starters,Paneer Tikka,"paneer marinated in hung curd and egg wash, grilled",280,veg,,yes,en
+D15,Bandra Bowl House (sample),Mains,Egg Curry,boiled eggs in onion-tomato gravy,230,egg,,yes,en
+D16,Bandra Bowl House (sample),Breads,Butter Naan,refined flour bread with butter,60,veg,,yes,en
+D17,Bandra Bowl House (sample),Breads,Tandoori Roti,whole wheat bread from the tandoor,30,veg,,yes,en
+D18,Bandra Bowl House (sample),Mains,Kaju Curry,rich gravy of roasted kaju and onion,310,veg,,yes,en
+D19,Bandra Bowl House (sample),Breads,Garlic Naan,naan topped with garlic and coriander,70,veg,,yes,en
+D20,Bandra Bowl House (sample),Rice,Jeera Rice,basmati with cumin,160,veg,,yes,en
+D21,Bandra Bowl House (sample),Rice,Chicken Biryani,dum biryani with chicken and fried onion,340,non_veg,,yes,en
+D22,Bandra Bowl House (sample),Rice,Steamed Rice,plain basmati,120,veg,,yes,en
+D23,Bandra Bowl House (sample),Desserts,Gulab Jamun,two khoya dumplings in sugar syrup,110,veg,,yes,en
+D24,Bandra Bowl House (sample),Desserts,Rasmalai,cottage cheese discs in saffron milk,140,veg,,yes,en
+D25,Bandra Bowl House (sample),Rice,Curd Rice,"rice with curd, mustard and curry leaves",0,veg,,yes,en
+D26,Bandra Bowl House (sample),Desserts,Brownie with Ice Cream,"chocolate brownie, vanilla scoop",190,egg,,yes,en
+D27,Bandra Bowl House (sample),Beverages,Masala Chaas,spiced buttermilk,70,veg,,yes,en
+D28,Bandra Bowl House (sample),Beverages,Fresh Lime Soda,sweet or salted,80,veg,,yes,en
+D29,Bandra Bowl House (sample),Starters,Chicken-style Soya Chaap,soya chaap grilled the way we grill chicken — no meat,250,veg,,yes,en
+D30,Bandra Bowl House (sample),Beverages,Mango Lassi,yogurt and alphonso pulp,120,veg,,yes,en
+D31,Bandra Bowl House (sample),Beverages,Cold Coffee,"milk, coffee and ice",150,veg,,yes,en
+D32,Bandra Bowl House (sample),Starters,Veg Spring Roll,cabbage and carrot rolls,200,veg,,yes,en
+D33,Bandra Bowl House (sample),Rice,Veg Biryani,"सब्ज़ियों वाली बिरयानी, चिकन स्टॉक में पकाई गई",260,veg,,yes,hi
+D34,Bandra Bowl House (sample),Mains,Dal Tadka,yellow dal tempered with ghee and cumin,190,veg,,yes,en
+D35,Bandra Bowl House (sample),Mains,Kadai Mushroom,mushroom and peppers in kadai masala,270,veg,,yes,en
+D36,Bandra Bowl House (sample),Rice,Veg Pulao,basmati with seasonal vegetables,210,veg,,yes,en
+D37,Bandra Bowl House (sample),Starters,Tandoori Chicken Half,chicken marinated in yogurt and spices,310,non_veg,,yes,en
+D38,Bandra Bowl House (sample),Mains,Methi Malai Matar,"fenugreek, peas and cream",270,veg,,no,en
+D39,Bandra Bowl House (sample),Mains,Malai Kofta,cottage cheese dumplings in mild gravy,300,veg,,yes,en
+D40,Bandra Bowl House (sample),Desserts,Phirni,ground rice pudding with cardamom,120,veg,,yes,en
+D41,Bandra Bowl House (sample),Mains,Shahi Paneer,paneer in badam aur khoya gravy,320,veg,,yes,hi-en
+D42,Bandra Bowl House (sample),Beverages,Sweet Lassi,thick sweet yogurt drink,100,veg,,yes,en
+D43,Bandra Bowl House (sample),Breads,Laccha Paratha,layered whole wheat paratha,60,veg,,yes,en
+D44,Bandra Bowl House (sample),Mains,Prawn Masala,prawns in coastal masala,420,non_veg,,yes,en
+D45,Bandra Bowl House (sample),Mains,Chef's Special,,350,veg,,yes,en
+D46,Bandra Bowl House (sample),Starters,Corn Cheese Balls,sweet corn and cheese fritters,230,veg,,yes,en
+D47,Bandra Bowl House (sample),Desserts,Kulfi,malai kulfi on a stick,90,veg,,yes,en
+D48,Bandra Bowl House (sample),Mains,Rajma,kidney beans in Punjabi gravy,200,veg,,yes,en
+D49,Bandra Bowl House (sample),Starters,Hara Bhara Kebab,"spinach, peas and potato patties, shallow fried",220,veg,,yes,en
+D50,Bandra Bowl House (sample),Rice,Egg Fried Rice,wok-tossed rice with scrambled egg,220,non_veg,,yes,en
