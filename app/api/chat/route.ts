@@ -2,7 +2,7 @@
 //
 // Outline of what goes here (Vercel AI SDK + the free OpenRouter model):
 //
-//   import { streamText, tool } from 'ai'
+//   import { convertToModelMessages, isStepCount, streamText, tool } from 'ai'
 //   import { createOpenRouter } from '@openrouter/ai-sdk-provider'
 //   import { z } from 'zod'
 //
@@ -10,14 +10,15 @@
 //
 //   const result = streamText({
 //     model: openrouter('openrouter/free'),
-//     system: '...your system prompt...',
-//     messages,
+//     instructions: '...your system prompt...',
+//     messages: await convertToModelMessages(messages),
+//     stopWhen: isStepCount(5), // without this it stops at the tool call and never writes a reply
 //     tools: {
 //       // TODO: the tools you wrote in the Define ticket (findDishes and dishDetails, from lib/menu.ts),
-//       // each with a zod input schema, calling your code in lib/.
+//       // each as tool({ description, inputSchema: z.object({ ... }), execute }), calling your code in lib/.
 //     },
 //   })
-//   return result.toUIMessageStreamResponse()
+//   return result.toUIMessageStreamResponse() // the page shows the tool parts, never the text parts
 //
 // The key is read here, on the server, and never sent to the browser.
 

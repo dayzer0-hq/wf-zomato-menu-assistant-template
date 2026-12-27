@@ -1,6 +1,8 @@
 # Zomato · Menu assistant (DZ0 simulation)
 
-This repository was made for you from the DZ0 template. It is a starting point, not the answer.
+This is the DZ0 starter, as your own repository or a ZIP. It is a starting point, not the answer.
+
+> **Practice project on a made-up menu.** We invented this restaurant, its dishes and its prices. Nothing here describes a real restaurant, and it must not be used for real food or allergy decisions. Your code writes every answer from the menu, and that still cannot make a dish safe.
 
 ## What is here
 
@@ -15,6 +17,8 @@ This repository was made for you from the DZ0 template. It is a starting point, 
 
 ## Run it
 
+You need Node.js 22.12 or a later 22, any 24, or 26 and above. The easiest choice is the LTS version from [nodejs.org](https://nodejs.org). Check yours with `node -v`.
+
 1. `npm install`
 2. Get a free key at [openrouter.ai/keys](https://openrouter.ai/keys). Copy `.env.example` to `.env.local` and paste the key there. Never commit `.env.local`.
 3. `npm run dev` and open http://localhost:3000.
@@ -23,8 +27,18 @@ The model is OpenRouter's free router, `openrouter/free`, called through the Ver
 
 ## Put it live
 
-Deploy free on [Vercel](https://vercel.com): import this repository, add `OPENROUTER_API_KEY` under Environment Variables, and deploy. The `….vercel.app` link is what you submit on the last ticket.
+Deploy free on [Vercel](https://vercel.com), either way:
 
-## How work is reviewed
+- **From your repository:** in Vercel, Add New → Project → import it. Add `OPENROUTER_API_KEY` under Environment Variables in the sidebar, then redeploy.
+- **From this folder, no GitHub:** `npx vercel login`, `npx vercel`, `npx vercel env add OPENROUTER_API_KEY --environment production`, then `npx vercel --prod`.
 
-One branch and one pull request per ticket, with `Closes #N` in the pull request body (`Closes #1`, `Closes #2`, `Closes #3`). Your pull request is reviewed automatically, and an approved one is merged for you. The last ticket is not a pull request: you submit the live link.
+A new key only reaches a new deploy. The `….vercel.app` link is what you submit on the last ticket.
+
+## How work is handed in
+
+I give you the work in the project chat on DZ0, one ticket at a time. When a ticket is ready, send me one of these in the same chat and press Submit:
+
+- a link to your own public pull request or repository, or
+- a ZIP of this folder, without `node_modules`, `.next` or `.env.local`.
+
+You do not need a GitHub issue, and you do not connect GitHub to DZ0. I review the work, then ask you a few questions about why you built it that way. The last ticket puts that reviewed code online: paste the live link into the ticket itself. The link does not replace the code, so if you changed anything since the review, show me the change in the chat first.
