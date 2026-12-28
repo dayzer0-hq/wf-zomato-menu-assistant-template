@@ -36,9 +36,9 @@ A new key only reaches a new deploy. The `….vercel.app` link is what you submi
 
 ## How work is handed in
 
-I give you the work in the project chat on DZ0, one ticket at a time. When a ticket is ready, send me one of these in the same chat and press Submit:
+I give you the work in the project chat on DZ0, one ticket at a time. When a ticket is ready, press **Submit** at the top of the ticket, next to Brief, and send me one of these:
 
 - a link to your own public pull request or repository, or
 - a ZIP of this folder, without `node_modules`, `.next` or `.env.local`.
 
-You do not need a GitHub issue, and you do not connect GitHub to DZ0. I review the work, then ask you a few questions about why you built it that way. The last ticket puts that reviewed code online: paste the live link into the ticket itself. The link does not replace the code, so if you changed anything since the review, show me the change in the chat first.
+You do not need a GitHub issue, and you do not connect GitHub to DZ0. I review the work, then ask you a few questions about why you built it that way. The last ticket puts that reviewed code online: press **Submit**, choose Live link and paste it. The link does not replace the code, so if you changed anything since the review, send me the changed code first.
