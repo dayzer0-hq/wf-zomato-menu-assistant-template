@@ -12,7 +12,7 @@ This is the DZ0 starter, as your own repository or a ZIP. It is a starting point
 | `lib/data.ts` | Reads the CSV. Your menu tools go in `lib/menu.ts`: `findDishes` and `dishDetails` (ticket 1). |
 | `docs/` | `docs/menu-rules.md` (ticket 1) and `docs/answer-checks.md` (ticket 2) go here. |
 | `app/api/chat/route.ts` | The chat route: a free OpenRouter model calling your menu tools (ticket 2). A stub for now. |
-| `app/page.tsx` | The menu chat diners order from. Build it from the Figma design (ticket 3). |
+| `app/page.tsx` | The menu chat diners order from. One simple page for a desktop, 1280 pixels wide (ticket 3). |
 | `.env.example` | The one setting you need: `OPENROUTER_API_KEY`. |
 
 ## Run it
@@ -38,7 +38,7 @@ A new key only reaches a new deploy. The `….vercel.app` link is what you submi
 
 I give you the work in the project chat on DZ0, one ticket at a time. When a ticket is ready, press **Submit** at the top of the ticket, next to Brief, and send me one of these:
 
-- a link to your own public pull request or repository, or
+- the full link to your own public repository (a link to one pull request is not enough), or
 - a ZIP of this folder, without `node_modules`, `.next` or `.env.local`.
 
-You do not need a GitHub issue, and you do not connect GitHub to DZ0. I review the work, then ask you a few questions about why you built it that way. The last ticket puts that reviewed code online: press **Submit**, choose Live link and paste it. The link does not replace the code, so if you changed anything since the review, send me the changed code first.
+You do not need a GitHub issue, and you do not connect GitHub to DZ0. I review the work, then ask you a few questions about why you built it that way. On the last ticket you put the app online, ask the live page five test questions, and write the results in a table in this README. Then press **Submit** two times: first send the project again, as a link or a ZIP, and when it is accepted, choose Live link and paste it.
